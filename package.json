@@ -9,6 +9,7 @@
     "preview": "vite preview"
   },
   "devDependencies": {
+    "purgecss": "^8.0.0",
     "vite": "^7.2.4"
   },
   "dependencies": {
